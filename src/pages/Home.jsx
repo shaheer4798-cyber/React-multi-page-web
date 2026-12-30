@@ -1,7 +1,7 @@
 import React from 'react'
 import { NavLink } from 'react-router'
 import Products from './Products'
-import Footer from '../components/footer'
+import Footer from '../components/Footer'
 
 function Home() {
   return (
