@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+body{
+    background-color: #000329;
+}
+
+.homeSection{
+    width: 100%;
+    background: linear-gradient(180deg, #080B38 10%, black 90%);
+    background-repeat: no-repeat;
+}
+
+/* 
+@media all and (max-width: 375px) {
+
+    .homeSection{
+        flex-direction: column-reverse;
+        width: 100%;
+    }
+    .homeSection img{
+        width: 200%;
+    }
+    .homeSection h1{
+        padding-right: 0;
+    }
+    .homePara{
+        padding-right: 0;
+    }
+    .Navbar{
+        width: 100%;
+        justify-content: space-between;
+    }
+    .Navbar ul{
+        gap: 5%;
+    }
+} */
