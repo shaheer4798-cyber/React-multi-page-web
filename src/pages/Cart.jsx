@@ -6,7 +6,7 @@ function Cart() {
 
   const { Cart, removeFromCart } = useContext(ProductContext)
 
-  if (Cart.length <= 0 || !Cart) {
+  if (!Cart || Cart.length <= 0 ) {
     
     return <div className='my-5 mb-10 mx-7'>
               <h1 className='text-2xl font-bold'>Your Cart</h1>

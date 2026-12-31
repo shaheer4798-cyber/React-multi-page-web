@@ -3,12 +3,7 @@ import { ProductContext } from './ProductContext'
 
 function ProductProvider({ children }) {
 
-  const [Cart, setCart] = useState([])
-  const cart = JSON.parse(localStorage.getItem('Cart'))
-  
-  useEffect(() => {
-    setCart(cart)
-  }, [])
+  const [Cart, setCart] = useState(JSON.parse(localStorage.getItem('Cart')) || [])
 
   const setCartState = (prod) => {
       setCart((prev) => [...prev, prod])

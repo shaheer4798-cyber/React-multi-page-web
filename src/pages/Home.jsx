@@ -1,13 +1,15 @@
 import React from 'react'
 import { NavLink } from 'react-router'
+import HeroImage from '../assets/hero.png'
 import Products from './Products'
-import Footer from '../components/Footer'
 
 function Home() {
+  console.log("HeroImage is here", HeroImage)
+
   return (
 
     <div>
-        <div className='flex flex-col-reverse text-center md:text-left md:flex-row items-center px-7 pb-10 md:p-8 md:py-13 homeSection'>
+        <div className='flex flex-col-reverse text-center md:text-left md:flex-row items-center px-7 pb-10 md:p-8 md:py-14 homeSection'>
           <div>
             <p className='font-medium text-base md:text-lg mb-2 text-[#8400ff]'> Shop smarter - enjoy more</p>
             <h1 className='text-3xl md:text-4xl font-bold md:leading-11'>Welcome to my React <span className='text-[#8400ff]'>E-Commerce Website.</span></h1>
@@ -17,7 +19,7 @@ function Home() {
           </div>
 
           <div className='w-full'>
-            <img src="src\assets\Neon Coding Hero Scene.png" alt="Hero-Image" className='w-full mx-auto' />
+            <img src={HeroImage} alt="Hero-Image" className='w-full mx-auto' />
           </div>
         </div>
 
